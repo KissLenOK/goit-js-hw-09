@@ -1,10 +1,6 @@
 import GLightbox from 'glightbox';
 import 'glightbox/dist/css/glightbox.min.css';
 
-const wrapper = document.querySelector('.wrapper');
-
-wrapper.insertAdjacentHTML('afterend', '<ul class="gallery"></ul>');
-
 const listGallery = document.querySelector('.gallery');
 
 const images = [
